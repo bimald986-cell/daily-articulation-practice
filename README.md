@@ -31,7 +31,8 @@ This repository contains short speeches (5–10 minutes when read slowly and cle
 - ✅ Day 25 – Speaking Concisely and Getting to the Point (completed on 13 Nov 2026)
 - ✅ Day 26 – Using Concrete Examples to Clarify Ideas (completed on 14 Nov 2026)
 - ✅ Day 27 – Responding to Questions with Clarity and Calm (completed on 20 Nov 2026)
-- ⭐ Day 28 – Handling Interruptions with Grace (today’s practice – 7 Dec 2026)
+- ✅ Day 28 – Handling Interruptions with Grace (completed on 7 Dec 2026)
+- ⭐ Day 29 – Authentic Presence and Being Yourself (today’s practice – 8 Dec 2026)
 
 ## How to use
 
@@ -83,6 +84,7 @@ Each speech focuses on different skills:
 - Day 26: Using Concrete Examples to Clarify Ideas
 - Day 27: Responding to Questions with Clarity and Calm
 - Day 28: Handling Interruptions with Grace
+- Day 29: Authentic Presence and Being Yourself
 - And so on...
 
 ---
