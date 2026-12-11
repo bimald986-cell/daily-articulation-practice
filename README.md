@@ -34,7 +34,8 @@ This repository contains short speeches (5–10 minutes when read slowly and cle
 - ✅ Day 28 – Handling Interruptions with Grace (completed on 7 Dec 2026)
 - ✅ Day 29 – Authentic Presence and Being Yourself (completed on 8 Dec 2026)
 - ✅ Day 30 – Adapting Your Message to the Audience (completed on 9 Dec 2026)
-- ⭐ Day 31 – Ending Conversations Gracefully (today’s practice – 10 Dec 2026)
+- ✅ Day 31 – Ending Conversations Gracefully (completed on 10 Dec 2026)
+- ⭐ Day 32 – Expressing Needs and Preferences Clearly (today’s practice – 11 Dec 2026)
 
 ## How to use
 
@@ -89,6 +90,7 @@ Each speech focuses on different skills:
 - Day 29: Authentic Presence and Being Yourself
 - Day 30: Adapting Your Message to the Audience
 - Day 31: Ending Conversations Gracefully
+- Day 32: Expressing Needs and Preferences Clearly
 - And so on...
 
 ---
