@@ -38,7 +38,8 @@ This repository contains short speeches (5–10 minutes when read slowly and cle
 - ✅ Day 32 – Expressing Needs and Preferences Clearly (completed on 11 Dec 2026)
 - ✅ Day 33 – Inviting Others to Contribute (completed on 12 Dec 2026)
 - ✅ Day 34 – Building on Others’ Ideas (completed on 13 Dec 2026)
-- ⭐ Day 35 – Celebrating Progress and Small Wins (today’s practice – 14 Dec 2026)
+- ✅ Day 35 – Celebrating Progress and Small Wins (completed on 14 Dec 2026)
+- ⭐ Day 36 – Speaking with Patience When Emotions Rise (today’s practice – 15 Dec 2026)
 
 ## How to use
 
@@ -97,6 +98,7 @@ Each speech focuses on different skills:
 - Day 33: Inviting Others to Contribute
 - Day 34: Building on Others’ Ideas
 - Day 35: Celebrating Progress and Small Wins
+- Day 36: Speaking with Patience When Emotions Rise
 - And so on...
 
 ---
