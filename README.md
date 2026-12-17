@@ -40,7 +40,8 @@ This repository contains short speeches (5–10 minutes when read slowly and cle
 - ✅ Day 34 – Building on Others’ Ideas (completed on 13 Dec 2026)
 - ✅ Day 35 – Celebrating Progress and Small Wins (completed on 14 Dec 2026)
 - ✅ Day 36 – Speaking with Patience When Emotions Rise (completed on 15 Dec 2026)
-- ⭐ Day 37 – Repairing Connection After a Misunderstanding (today’s practice – 16 Dec 2026)
+- ✅ Day 37 – Repairing Connection After a Misunderstanding (completed on 16 Dec 2026)
+- ⭐ Day 38 – Admitting When You Don’t Know (today’s practice – 17 Dec 2026)
 
 ## How to use
 
@@ -101,6 +102,7 @@ Each speech focuses on different skills:
 - Day 35: Celebrating Progress and Small Wins
 - Day 36: Speaking with Patience When Emotions Rise
 - Day 37: Repairing Connection After a Misunderstanding
+- Day 38: Admitting When You Don’t Know
 - And so on...
 
 ---
