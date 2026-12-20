@@ -42,7 +42,8 @@ This repository contains short speeches (5–10 minutes when read slowly and cle
 - ✅ Day 36 – Speaking with Patience When Emotions Rise (completed on 15 Dec 2026)
 - ✅ Day 37 – Repairing Connection After a Misunderstanding (completed on 16 Dec 2026)
 - ✅ Day 38 – Admitting When You Don’t Know (completed on 17 Dec 2026)
-- ⭐ Day 39 – Asking for Help Clearly (today’s practice – 18 Dec 2026)
+- ✅ Day 39 – Asking for Help Clearly (completed on 18 Dec 2026)
+- ⭐ Day 40 – Setting Boundaries Clearly and Kindly (today’s practice – 20 Dec 2026)
 
 ## How to use
 
@@ -105,6 +106,7 @@ Each speech focuses on different skills:
 - Day 37: Repairing Connection After a Misunderstanding
 - Day 38: Admitting When You Don’t Know
 - Day 39: Asking for Help Clearly
+- Day 40: Setting Boundaries Clearly and Kindly
 - And so on...
 
 ---
