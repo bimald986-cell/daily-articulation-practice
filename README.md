@@ -44,7 +44,8 @@ This repository contains short speeches (5–10 minutes when read slowly and cle
 - ✅ Day 38 – Admitting When You Don’t Know (completed on 17 Dec 2026)
 - ✅ Day 39 – Asking for Help Clearly (completed on 18 Dec 2026)
 - ✅ Day 40 – Setting Boundaries Clearly and Kindly (completed on 20 Dec 2026)
-- ⭐ Day 41 – Giving Clear Updates and Closing Loops (today’s practice – 21 Dec 2026)
+- ✅ Day 41 – Giving Clear Updates and Closing Loops (completed on 21 Dec 2026)
+- ⭐ Day 42 – Sharing Credit and Highlighting Team Contributions (today’s practice – 22 Dec 2026)
 
 ## How to use
 
@@ -109,6 +110,7 @@ Each speech focuses on different skills:
 - Day 39: Asking for Help Clearly
 - Day 40: Setting Boundaries Clearly and Kindly
 - Day 41: Giving Clear Updates and Closing Loops
+- Day 42: Sharing Credit and Highlighting Team Contributions
 - And so on...
 
 ---
