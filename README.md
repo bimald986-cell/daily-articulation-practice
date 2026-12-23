@@ -45,7 +45,8 @@ This repository contains short speeches (5–10 minutes when read slowly and cle
 - ✅ Day 39 – Asking for Help Clearly (completed on 18 Dec 2026)
 - ✅ Day 40 – Setting Boundaries Clearly and Kindly (completed on 20 Dec 2026)
 - ✅ Day 41 – Giving Clear Updates and Closing Loops (completed on 21 Dec 2026)
-- ⭐ Day 42 – Sharing Credit and Highlighting Team Contributions (today’s practice – 22 Dec 2026)
+- ✅ Day 42 – Sharing Credit and Highlighting Team Contributions (completed on 22 Dec 2026)
+- ⭐ Day 43 – Showing Genuine Interest in Others (today’s practice – 23 Dec 2026)
 
 ## How to use
 
@@ -111,6 +112,7 @@ Each speech focuses on different skills:
 - Day 40: Setting Boundaries Clearly and Kindly
 - Day 41: Giving Clear Updates and Closing Loops
 - Day 42: Sharing Credit and Highlighting Team Contributions
+- Day 43: Showing Genuine Interest in Others
 - And so on...
 
 ---
