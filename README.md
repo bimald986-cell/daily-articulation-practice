@@ -46,7 +46,8 @@ This repository contains short speeches (5–10 minutes when read slowly and cle
 - ✅ Day 40 – Setting Boundaries Clearly and Kindly (completed on 20 Dec 2026)
 - ✅ Day 41 – Giving Clear Updates and Closing Loops (completed on 21 Dec 2026)
 - ✅ Day 42 – Sharing Credit and Highlighting Team Contributions (completed on 22 Dec 2026)
-- ⭐ Day 43 – Showing Genuine Interest in Others (today’s practice – 23 Dec 2026)
+- ✅ Day 43 – Showing Genuine Interest in Others (completed on 23 Dec 2026)
+- ⭐ Day 44 – Using Gentle Humor to Build Connection (today’s practice – 24 Dec 2026)
 
 ## How to use
 
@@ -113,6 +114,7 @@ Each speech focuses on different skills:
 - Day 41: Giving Clear Updates and Closing Loops
 - Day 42: Sharing Credit and Highlighting Team Contributions
 - Day 43: Showing Genuine Interest in Others
+- Day 44: Using Gentle Humor to Build Connection
 - And so on...
 
 ---
