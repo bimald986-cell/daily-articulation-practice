@@ -47,7 +47,8 @@ This repository contains short speeches (5–10 minutes when read slowly and cle
 - ✅ Day 41 – Giving Clear Updates and Closing Loops (completed on 21 Dec 2026)
 - ✅ Day 42 – Sharing Credit and Highlighting Team Contributions (completed on 22 Dec 2026)
 - ✅ Day 43 – Showing Genuine Interest in Others (completed on 23 Dec 2026)
-- ⭐ Day 44 – Using Gentle Humor to Build Connection (today’s practice – 24 Dec 2026)
+- ✅ Day 44 – Using Gentle Humor to Build Connection (completed on 24 Dec 2026)
+- ⭐ Day 45 – Making Space for Different Perspectives (today’s practice – 25 Dec 2026)
 
 ## How to use
 
@@ -115,6 +116,7 @@ Each speech focuses on different skills:
 - Day 42: Sharing Credit and Highlighting Team Contributions
 - Day 43: Showing Genuine Interest in Others
 - Day 44: Using Gentle Humor to Build Connection
+- Day 45: Making Space for Different Perspectives
 - And so on...
 
 ---
