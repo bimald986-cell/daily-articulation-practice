@@ -51,7 +51,8 @@ This repository contains short speeches (5–10 minutes when read slowly and cle
 - ✅ Day 45 – Making Space for Different Perspectives (completed on 25 Dec 2026)
 - ✅ Day 46 – Acknowledging Others’ Efforts and Progress (completed on 26 Dec 2026)
 - ✅ Day 47 – Following Through on Your Word (completed on 27 Dec 2026)
-- ⭐ Day 48 – Confirming Agreements and Next Actions (today’s practice – 28 Dec 2026)
+- ✅ Day 48 – Confirming Agreements and Next Actions (completed on 28 Dec 2026)
+- ⭐ Day 49 – Clarifying Expectations Up Front (today’s practice – 29 Dec 2026)
 
 ## How to use
 
@@ -123,6 +124,7 @@ Each speech focuses on different skills:
 - Day 46: Acknowledging Others’ Efforts and Progress
 - Day 47: Following Through on Your Word
 - Day 48: Confirming Agreements and Next Actions
+- Day 49: Clarifying Expectations Up Front
 - And so on...
 
 ---
