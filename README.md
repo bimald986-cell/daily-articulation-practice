@@ -52,7 +52,8 @@ This repository contains short speeches (5–10 minutes when read slowly and cle
 - ✅ Day 46 – Acknowledging Others’ Efforts and Progress (completed on 26 Dec 2026)
 - ✅ Day 47 – Following Through on Your Word (completed on 27 Dec 2026)
 - ✅ Day 48 – Confirming Agreements and Next Actions (completed on 28 Dec 2026)
-- ⭐ Day 49 – Clarifying Expectations Up Front (today’s practice – 29 Dec 2026)
+- ✅ Day 49 – Clarifying Expectations Up Front (completed on 29 Dec 2026)
+- ⭐ Day 50 – Speaking with Steady Warmth (today’s practice – 31 Dec 2026)
 
 ## How to use
 
@@ -125,6 +126,7 @@ Each speech focuses on different skills:
 - Day 47: Following Through on Your Word
 - Day 48: Confirming Agreements and Next Actions
 - Day 49: Clarifying Expectations Up Front
+- Day 50: Speaking with Steady Warmth
 - And so on...
 
 ---
